@@ -1,31 +1,43 @@
-# Portfólio profissional — Hewerton Angelo
+# Hewerton Angelo · Dados, código e operação
 
-Site estático para GitHub Pages, em português, com apresentação profissional e três demonstrações interativas:
+[Ver portfólio](https://kiaestudio.github.io/hewertonangelo.github.io/) · [LinkedIn](https://www.linkedin.com/in/hewertonangelo/)
 
-| Projeto | Página | O que mostra |
-| --- | --- | --- |
-| Planejamento preventivo | `projetos/manutencao.html` | Horizonte de 52 semanas, filtros por área e periodicidade, calendário mensal a anual. |
-| Análise de perdas | `projetos/perdas.html` | Taxa de perdas, causas por etapa, ranking por taxa e projeção simples para um mês parcial. |
-| Action Planner | `projetos/acoes.html` | Quadro Kanban com filtros, movimentação por arrastar ou botões, prazos e estado local. |
+Portfólio estático em HTML, CSS e JavaScript, com nove estudos de caso em analytics, logística, manutenção e automação. Três deles oferecem demonstrações interativas. O estudo de perdas é alimentado por um **pipeline Python real**, executado sobre uma base **100% sintética**.
 
-Os dados, nomes de equipamentos, unidades, datas, tarefas e volumes das demonstrações são **fictícios**. Elas ilustram o tipo de problema resolvido; não se conectam a SAP, BigQuery, Sheets ou qualquer sistema corporativo. A versão operacional de cada projeto tem regras e integrações próprias.
+| Estudo | O que está disponível |
+| --- | --- |
+| Loss Intelligence | [Dashboard interativo](projetos/perdas.html), [pipeline Python](analysis/build_demo.py), [consulta SQL de exemplo](analysis/loss_metrics.sql). |
+| Planejamento em 52 semanas | [Calendário interativo](projetos/manutencao.html) com periodicidades mensais, bimestrais, trimestrais, semestrais e anuais. |
+| Action Planner | [Quadro Kanban](projetos/acoes.html) com filtros e estados locais. |
+| Monitoramento de alto valor | Visão no dashboard de perdas com percentil 90 calculado apenas na amostra fictícia. |
+| Indicadores de manutenção | Estudo descritivo sobre WIP e acompanhamento gerencial. |
+| Requisições digitais | Estudo descritivo de digitalização do fluxo de materiais e EPIs. |
+| Recebimento single x massivo | Estudo descritivo com camadas gerenciais, operação e priorização por aging. |
+| Acuracidade de inventário | Estudo descritivo de investigação de divergências e controles de estoque. |
+| Catálogo visual de peças | Estudo descritivo de busca visual, disponibilidade e requisição. |
 
-## Organização
+## Pipeline de dados
 
-- `index.html`: apresentação, projetos, trajetória e contato.
-- `projetos/`: exemplos interativos.
-- `styles.css`: estilos compartilhados, inclusive layout responsivo.
-- `demos.js`: dados de amostra e lógica das demonstrações.
-- `app.js`: ano no rodapé.
-- `favicon.svg`: ícone próprio.
-- `.nojekyll`: publica o HTML estático sem processamento do Jekyll.
+`analysis/build_demo.py` gera eventos de rastreamento fictícios de forma determinística, consolida o **último evento por `shipment_id`**, calcula volumes e perdas, compara unidades dentro do mesmo cluster, obtém uma projeção linear ilustrativa para um mês parcial e grava `assets/data/loss-analytics.json`. O navegador lê esse JSON para construir o painel. Há validações para garantir que as somas por etapa, unidade e cluster coincidam com os totais do mês.
 
-Abra `index.html` em um navegador ou execute `python3 -m http.server 8000` na raiz e visite `http://localhost:8000/`. Não há dependências de build, banco de dados ou chaves de API. As fontes externas são opcionais; há fontes de sistema como alternativa.
+```bash
+python3 -m pip install -r analysis/requirements.txt
+python3 analysis/build_demo.py --check
+python3 -m unittest discover -s analysis -p 'test_*.py'
+python3 -m http.server 8000
+```
 
-## Notas da demonstração
+Abra `http://localhost:8000/` depois de iniciar o servidor. Para regenerar o JSON após mudar o script, execute `python3 analysis/build_demo.py` sem `--check`. A consulta `analysis/loss_metrics.sql` é um exemplo **independente e executável no BigQuery** sobre linhas inventadas; o dashboard público recebe seus dados do Python, não dessa consulta.
 
-- Manutenção: 2027 começa na segunda-feira, 4 de janeiro; o mapa exibe 52 semanas até 2 de janeiro de 2028. Os compromissos são datas do calendário, repetidas por **meses** (1, 2, 3, 6 ou 12), e depois posicionadas na semana correspondente. Não se usa o atalho impreciso de tratar um mês como quatro semanas.
-- Perdas: taxa = perdas / volume processado. A projeção ilustrativa para dezembro usa 16 dias observados e 31 dias no mês; meses fechados não recebem projeção.
-- Ações: alterações ficam apenas no `localStorage` do navegador; o botão de restauração repõe as tarefas de exemplo.
+## Interface
 
-Contato público: [LinkedIn](https://www.linkedin.com/in/hewertonangelo/) · [GitHub](https://github.com/KiaEstudio).
+- CSS moderno com camadas, perspectiva, brilho cônico e parallax discreto em elementos decorativos.
+- Galeria filtrável, navegação rápida por `Ctrl/⌘ + K` e estudos de caso em modal.
+- SVG de dados gerado no navegador, conteúdo responsivo e suporte a `prefers-reduced-motion`.
+- Sem framework JavaScript, sem conta de usuário, sem token ou integração corporativa.
+
+## Escopo público
+
+Os nomes de unidades, remessas, equipamentos, tarefas, volumes, valores e taxas desta demonstração foram inventados. Números de exemplo **não representam resultados de empregadores**. Os estudos descritivos explicam o tipo de problema trabalhado sem publicar bases, regras internas, contatos pessoais ou métricas não verificadas. A trajetória resumida aponta para o [LinkedIn público](https://www.linkedin.com/in/hewertonangelo/) para detalhes atualizados.
+
+A versão anterior do site permanece preservada na branch [`archive/legacy-2020-portfolio`](https://github.com/KiaEstudio/hewertonangelo.github.io/tree/archive/legacy-2020-portfolio). Os arquivos legados seguem no repositório; o site atual usa `index.html`, `portfolio-v2.css`, `portfolio-v2.js`, `analytics.css`, `analytics.js`, `analysis/`, `assets/data/` e `projetos/`.

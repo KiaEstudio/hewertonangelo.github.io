@@ -1,0 +1,423 @@
+{
+  "meta": {
+    "dataset": "100% sintético e reproduzível",
+    "snapshot": "2026-12-16",
+    "raw_events": 13380,
+    "distinct_shipments": 6400,
+    "events_collapsed": 6980,
+    "method": "Último evento por shipment_id; taxa = perdas / volume; projeção linear ilustrativa"
+  },
+  "months": {
+    "2026-09": {
+      "volume": 1600,
+      "losses": 43,
+      "rate": 2.688,
+      "stages": [
+        {
+          "name": "Recebimento",
+          "losses": 13
+        },
+        {
+          "name": "Triagem",
+          "losses": 14
+        },
+        {
+          "name": "Expedição",
+          "losses": 16
+        }
+      ],
+      "clusters": [
+        {
+          "name": "Automatizado",
+          "volume": 796,
+          "losses": 17,
+          "rate": 2.136
+        },
+        {
+          "name": "Manual",
+          "volume": 804,
+          "losses": 26,
+          "rate": 3.234
+        }
+      ],
+      "units": [
+        {
+          "name": "Unidade B",
+          "cluster": "Automatizado",
+          "volume": 189,
+          "losses": 6,
+          "rate": 3.175,
+          "rank": 1
+        },
+        {
+          "name": "Unidade C",
+          "cluster": "Automatizado",
+          "volume": 226,
+          "losses": 7,
+          "rate": 3.097,
+          "rank": 2
+        },
+        {
+          "name": "Unidade D",
+          "cluster": "Automatizado",
+          "volume": 192,
+          "losses": 3,
+          "rate": 1.562,
+          "rank": 3
+        },
+        {
+          "name": "Unidade A",
+          "cluster": "Automatizado",
+          "volume": 189,
+          "losses": 1,
+          "rate": 0.529,
+          "rank": 4
+        },
+        {
+          "name": "Unidade H",
+          "cluster": "Manual",
+          "volume": 202,
+          "losses": 9,
+          "rate": 4.455,
+          "rank": 1
+        },
+        {
+          "name": "Unidade F",
+          "cluster": "Manual",
+          "volume": 218,
+          "losses": 7,
+          "rate": 3.211,
+          "rank": 2
+        },
+        {
+          "name": "Unidade E",
+          "cluster": "Manual",
+          "volume": 192,
+          "losses": 6,
+          "rate": 3.125,
+          "rank": 3
+        },
+        {
+          "name": "Unidade G",
+          "cluster": "Manual",
+          "volume": 192,
+          "losses": 4,
+          "rate": 2.083,
+          "rank": 4
+        }
+      ],
+      "high_value_items": 160,
+      "high_value_aged": 80,
+      "high_value_rule": "Percentil 90 do valor no mês (somente nesta amostra)"
+    },
+    "2026-10": {
+      "volume": 1600,
+      "losses": 41,
+      "rate": 2.562,
+      "stages": [
+        {
+          "name": "Recebimento",
+          "losses": 12
+        },
+        {
+          "name": "Triagem",
+          "losses": 18
+        },
+        {
+          "name": "Expedição",
+          "losses": 11
+        }
+      ],
+      "clusters": [
+        {
+          "name": "Automatizado",
+          "volume": 795,
+          "losses": 17,
+          "rate": 2.138
+        },
+        {
+          "name": "Manual",
+          "volume": 805,
+          "losses": 24,
+          "rate": 2.981
+        }
+      ],
+      "units": [
+        {
+          "name": "Unidade A",
+          "cluster": "Automatizado",
+          "volume": 211,
+          "losses": 8,
+          "rate": 3.791,
+          "rank": 1
+        },
+        {
+          "name": "Unidade C",
+          "cluster": "Automatizado",
+          "volume": 184,
+          "losses": 3,
+          "rate": 1.63,
+          "rank": 2
+        },
+        {
+          "name": "Unidade D",
+          "cluster": "Automatizado",
+          "volume": 195,
+          "losses": 3,
+          "rate": 1.538,
+          "rank": 3
+        },
+        {
+          "name": "Unidade B",
+          "cluster": "Automatizado",
+          "volume": 205,
+          "losses": 3,
+          "rate": 1.463,
+          "rank": 4
+        },
+        {
+          "name": "Unidade F",
+          "cluster": "Manual",
+          "volume": 196,
+          "losses": 8,
+          "rate": 4.082,
+          "rank": 1
+        },
+        {
+          "name": "Unidade H",
+          "cluster": "Manual",
+          "volume": 207,
+          "losses": 6,
+          "rate": 2.899,
+          "rank": 2
+        },
+        {
+          "name": "Unidade G",
+          "cluster": "Manual",
+          "volume": 212,
+          "losses": 6,
+          "rate": 2.83,
+          "rank": 3
+        },
+        {
+          "name": "Unidade E",
+          "cluster": "Manual",
+          "volume": 190,
+          "losses": 4,
+          "rate": 2.105,
+          "rank": 4
+        }
+      ],
+      "high_value_items": 160,
+      "high_value_aged": 80,
+      "high_value_rule": "Percentil 90 do valor no mês (somente nesta amostra)"
+    },
+    "2026-11": {
+      "volume": 1600,
+      "losses": 37,
+      "rate": 2.312,
+      "stages": [
+        {
+          "name": "Recebimento",
+          "losses": 14
+        },
+        {
+          "name": "Triagem",
+          "losses": 12
+        },
+        {
+          "name": "Expedição",
+          "losses": 11
+        }
+      ],
+      "clusters": [
+        {
+          "name": "Automatizado",
+          "volume": 797,
+          "losses": 15,
+          "rate": 1.882
+        },
+        {
+          "name": "Manual",
+          "volume": 803,
+          "losses": 22,
+          "rate": 2.74
+        }
+      ],
+      "units": [
+        {
+          "name": "Unidade B",
+          "cluster": "Automatizado",
+          "volume": 207,
+          "losses": 7,
+          "rate": 3.382,
+          "rank": 1
+        },
+        {
+          "name": "Unidade A",
+          "cluster": "Automatizado",
+          "volume": 194,
+          "losses": 4,
+          "rate": 2.062,
+          "rank": 2
+        },
+        {
+          "name": "Unidade D",
+          "cluster": "Automatizado",
+          "volume": 191,
+          "losses": 3,
+          "rate": 1.571,
+          "rank": 3
+        },
+        {
+          "name": "Unidade C",
+          "cluster": "Automatizado",
+          "volume": 205,
+          "losses": 1,
+          "rate": 0.488,
+          "rank": 4
+        },
+        {
+          "name": "Unidade E",
+          "cluster": "Manual",
+          "volume": 201,
+          "losses": 7,
+          "rate": 3.483,
+          "rank": 1
+        },
+        {
+          "name": "Unidade G",
+          "cluster": "Manual",
+          "volume": 194,
+          "losses": 6,
+          "rate": 3.093,
+          "rank": 2
+        },
+        {
+          "name": "Unidade H",
+          "cluster": "Manual",
+          "volume": 207,
+          "losses": 6,
+          "rate": 2.899,
+          "rank": 3
+        },
+        {
+          "name": "Unidade F",
+          "cluster": "Manual",
+          "volume": 201,
+          "losses": 3,
+          "rate": 1.493,
+          "rank": 4
+        }
+      ],
+      "high_value_items": 160,
+      "high_value_aged": 88,
+      "high_value_rule": "Percentil 90 do valor no mês (somente nesta amostra)"
+    },
+    "2026-12": {
+      "volume": 1600,
+      "losses": 34,
+      "rate": 2.125,
+      "stages": [
+        {
+          "name": "Recebimento",
+          "losses": 7
+        },
+        {
+          "name": "Triagem",
+          "losses": 14
+        },
+        {
+          "name": "Expedição",
+          "losses": 13
+        }
+      ],
+      "clusters": [
+        {
+          "name": "Automatizado",
+          "volume": 793,
+          "losses": 17,
+          "rate": 2.144
+        },
+        {
+          "name": "Manual",
+          "volume": 807,
+          "losses": 17,
+          "rate": 2.107
+        }
+      ],
+      "units": [
+        {
+          "name": "Unidade B",
+          "cluster": "Automatizado",
+          "volume": 202,
+          "losses": 7,
+          "rate": 3.465,
+          "rank": 1
+        },
+        {
+          "name": "Unidade D",
+          "cluster": "Automatizado",
+          "volume": 194,
+          "losses": 5,
+          "rate": 2.577,
+          "rank": 2
+        },
+        {
+          "name": "Unidade A",
+          "cluster": "Automatizado",
+          "volume": 201,
+          "losses": 4,
+          "rate": 1.99,
+          "rank": 3
+        },
+        {
+          "name": "Unidade C",
+          "cluster": "Automatizado",
+          "volume": 196,
+          "losses": 1,
+          "rate": 0.51,
+          "rank": 4
+        },
+        {
+          "name": "Unidade H",
+          "cluster": "Manual",
+          "volume": 191,
+          "losses": 6,
+          "rate": 3.141,
+          "rank": 1
+        },
+        {
+          "name": "Unidade G",
+          "cluster": "Manual",
+          "volume": 221,
+          "losses": 6,
+          "rate": 2.715,
+          "rank": 2
+        },
+        {
+          "name": "Unidade F",
+          "cluster": "Manual",
+          "volume": 182,
+          "losses": 4,
+          "rate": 2.198,
+          "rank": 3
+        },
+        {
+          "name": "Unidade E",
+          "cluster": "Manual",
+          "volume": 213,
+          "losses": 1,
+          "rate": 0.469,
+          "rank": 4
+        }
+      ],
+      "high_value_items": 160,
+      "high_value_aged": 94,
+      "high_value_rule": "Percentil 90 do valor no mês (somente nesta amostra)",
+      "observed_days": 16,
+      "days_in_month": 31,
+      "forecast_losses": 66
+    }
+  }
+}
