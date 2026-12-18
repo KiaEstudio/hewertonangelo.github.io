@@ -4,17 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080f1c">
-  <meta name="description" content="Hewerton Angelo — analytics, engenharia de dados e automação para operações. Explore projetos, dashboards e um pipeline Python reproduzível com dados fictícios.">
+  <meta name="description" content="Hewerton Angelo — dados, código e operação. Explore projetos de analytics, automação e o Mapa Vivo de Perdas 3D com dados fictícios.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Hewerton Angelo — Dados, código e operação">
-  <meta property="og:description" content="Projetos de analytics e automação que conectam o chão da operação à decisão. Demonstrações públicas com dados fictícios.">
+  <meta property="og:description" content="Projetos de analytics, automação e interfaces interativas que conectam a operação à decisão. Demonstrações públicas com dados fictícios.">
   <title>Hewerton Angelo — Dados, código e operação</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="portfolio-v2.css?v=3">
-  <script src="portfolio-v2.js?v=1" defer></script>
+  <link rel="stylesheet" href="portfolio-immersive.css?v=1">
+  <script src="portfolio-v2.js?v=2" defer></script>
 </head>
 <body class="portfolio-v2">
   <a class="skip-link" href="#main">Pular para o conteúdo</a>
@@ -33,28 +34,23 @@
     <section class="hero wrap" id="top" aria-labelledby="hero-heading">
       <div class="hero-grid" aria-hidden="true"></div>
       <div class="hero-copy reveal">
-        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> PORTFÓLIO / HEWERTON ANGELO <span class="slash">/</span> 2026</p>
-        <h1 id="hero-heading">Eu construo a ponte entre <span class="headline-ink">dados</span> e <span class="headline-outline">decisões.</span></h1>
-        <p class="hero-intro">Analytics, desenvolvimento e automação aplicados à logística e à manutenção. Transformo perguntas da operação em análises verificáveis, painéis úteis e sistemas que a equipe consegue usar.</p>
-        <div class="hero-cta"><a class="cta cta-main" href="#projetos">Explorar projetos <span aria-hidden="true">↗</span></a><a class="cta cta-line" href="projetos/perdas.html">Abrir o laboratório de dados <span aria-hidden="true">↗</span></a></div>
-        <div class="hero-foot"><span class="foot-rule"></span><span>SQL · PYTHON · BIGQUERY · POWER BI · APPS SCRIPT</span></div>
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> HEWERTON ANGELO <span class="slash">/</span> DADOS · CÓDIGO · OPERAÇÃO</p>
+        <h1 id="hero-heading"><span class="hero-line">Dados que</span><span class="hero-line headline-outline">movem</span><span class="hero-line">operações<span class="hero-period">.</span></span></h1>
+        <p class="hero-intro">Eu transformo perguntas da operação em análises verificáveis, interfaces que revelam padrões e sistemas que ajudam equipes a agir.</p>
+        <div class="hero-cta"><a class="cta cta-main" href="#projetos">Explorar projetos <span aria-hidden="true">↗</span></a><a class="cta cta-line" href="projetos/mapa-vivo.html">Conhecer o mapa 3D <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-foot"><span class="foot-rule"></span><span>ANALYTICS / FRONT-END / AUTOMAÇÃO / SUPPLY CHAIN</span></div>
       </div>
 
-      <div class="hero-scene reveal" id="hero-scene" aria-label="Ilustração de código Python, gráfico e indicadores fictícios">
+      <div class="hero-scene reveal" id="hero-scene" aria-label="Prévia do projeto Mapa Vivo de Perdas 3D, uma demonstração com dados fictícios">
         <div class="scene-halo" data-depth="8"></div><div class="scene-ring" data-depth="16"></div>
-        <div class="scene-card scene-code" data-depth="24">
-          <div class="window-top"><div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div><span>analysis / build_demo.py</span><span class="window-status">● LIVE DEMO</span></div>
-          <pre aria-hidden="true"><code><span class="code-comment"># Dados sintéticos. Métricas auditáveis.</span>
-<span class="code-purple">events</span> = <span class="code-yellow">synthetic_events</span>(seed=<span class="code-coral">2741</span>)
-<span class="code-purple">result</span> = <span class="code-yellow">analyse</span>(events)
-<span class="code-purple">rate</span> = losses / volume * <span class="code-coral">100</span>
-
-<span class="code-green">✓</span> deduplicate(shipment_id)
-<span class="code-green">✓</span> rank(within_cluster)</code></pre>
-          <div class="code-footer"><span>PYTHON / PANDAS</span><span>100% DADOS FICTÍCIOS</span></div>
-        </div>
-        <div class="scene-card scene-metric" data-depth="-13"><span>AMOSTRA ANALISADA</span><strong id="hero-sample">6.400</strong><small>remessas sintéticas</small><div class="metric-spark" aria-hidden="true"><i style="--h:35%"></i><i style="--h:51%"></i><i style="--h:42%"></i><i style="--h:72%"></i><i style="--h:62%"></i><i style="--h:85%"></i><i style="--h:78%"></i><i style="--h:100%"></i></div></div>
-        <div class="scene-coordinate" aria-hidden="true">01° DATA / 02° INSIGHT / 03° ACTION</div>
+        <div class="scene-ghost" aria-hidden="true">H/A</div>
+        <a class="scene-showcase" data-depth="24" href="projetos/mapa-vivo.html" aria-label="Conhecer o projeto Mapa Vivo de Perdas 3D">
+          <span class="scene-showcase-top"><span>HA / EXPERIMENT 01</span><span>WEBGL · DATA STORY</span></span>
+          <img src="assets/mapa-vivo-preview.webp" alt="Interface demonstrativa do mapa de perdas com planta logística 3D, indicadores e análises" width="1672" height="963" fetchpriority="high">
+          <span class="scene-showcase-bottom"><strong>Mapa Vivo de Perdas 3D</strong><span>Explorar projeto ↗</span></span>
+        </a>
+        <div class="scene-stamp" data-depth="-13" aria-hidden="true"><span>01 / 3D</span><small>DADOS<br>EM MOVIMENTO</small></div>
+        <div class="scene-coordinate" aria-hidden="true">EXPERIÊNCIA DIGITAL / 2026</div>
       </div>
       <a class="scroll-cue" href="#projetos"><span>SCROLL PARA EXPLORAR</span><i aria-hidden="true">↓</i></a>
     </section>
@@ -64,10 +60,18 @@
     <section class="intro-band wrap reveal" aria-label="Especialidades"><p>O melhor indicador é aquele que <em>muda uma decisão.</em></p><div><span><b>01</b> Investigar causas</span><span><b>02</b> Construir sistemas</span><span><b>03</b> Dar escala à rotina</span></div></section>
 
     <section class="projects-section wrap" id="projetos" aria-labelledby="project-title">
-      <div class="section-head reveal"><div><span class="section-index">01 / PROJETOS</span><h2 id="project-title">Código aplicado ao <em>mundo real.</em></h2></div><p>Problemas de operação transformados em produtos de dados. Os exemplos públicos foram reconstruídos com informações fictícias.</p></div>
-      <div class="filter-bar" role="group" aria-label="Filtrar projetos"><button class="filter active" type="button" data-filter="all" aria-pressed="true">Todos <span>06</span></button><button class="filter" type="button" data-filter="analytics" aria-pressed="false">Analytics</button><button class="filter" type="button" data-filter="automation" aria-pressed="false">Automação</button><button class="filter" type="button" data-filter="product" aria-pressed="false">Produto</button></div>
+      <div class="section-head reveal"><div><span class="section-index">01 / PROJETOS</span><h2 id="project-title">Ideias que viraram <em>interfaces.</em></h2></div><p>Do problema operacional ao produto de dados: cada projeto revela uma forma diferente de investigar, construir e comunicar.</p></div>
+      <div class="filter-bar" role="group" aria-label="Filtrar projetos"><button class="filter active" type="button" data-filter="all" aria-pressed="true">Todos <span>07</span></button><button class="filter" type="button" data-filter="analytics" aria-pressed="false">Analytics</button><button class="filter" type="button" data-filter="automation" aria-pressed="false">Automação</button><button class="filter" type="button" data-filter="product" aria-pressed="false">Produto</button></div>
 
       <div class="project-grid" id="project-grid">
+        <article class="work-card work-feature work-map reveal" data-category="analytics product">
+          <a class="work-art art-map" href="projetos/mapa-vivo.html" aria-label="Explorar o case do Mapa Vivo de Perdas 3D">
+            <div class="art-top"><span>MAPA VIVO / 3D</span><span>PROJETO EM DESTAQUE</span></div>
+            <img src="assets/mapa-vivo-preview.webp" alt="Prévia do mapa logístico 3D com pontos de investigação e painéis analíticos" width="1672" height="963" loading="lazy">
+            <div class="art-bottom">PROTÓTIPO INTERATIVO <span>DADOS 100% FICTÍCIOS</span></div>
+          </a>
+          <div class="work-info"><div class="work-label">NOVO <span>/</span> DATA EXPERIENCE</div><h3>Mapa Vivo de Perdas <span>3D</span></h3><p>Uma planta navegável transforma eventos simulados em uma leitura espacial da operação. Selecione áreas e pontos para investigar perdas, causas, tendências, prioridades e uma projeção ilustrativa.</p><div class="work-tags"><span>Three.js</span><span>JavaScript</span><span>Analytics</span><span>Visualização 3D</span></div><div class="work-links"><a href="projetos/mapa-vivo.html">Conhecer o projeto <span aria-hidden="true">↗</span></a><a href="https://kiaestudio.github.io/mapa-vivo-de-perdas-3d/" target="_blank" rel="noopener noreferrer">Abrir demonstração <span aria-hidden="true">↗</span></a></div></div>
+        </article>
         <article class="work-card work-feature reveal" data-category="analytics product">
           <a class="work-art art-loss" href="projetos/perdas.html" aria-label="Explorar o case de Loss Intelligence">
             <div class="art-top"><span>LOSS INTELLIGENCE</span><span>DATA PRODUCT / 01</span></div>

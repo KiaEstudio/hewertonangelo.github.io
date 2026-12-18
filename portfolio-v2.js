@@ -12,7 +12,8 @@
     })
     .then(data => {
       const current = data.months['2026-12'];
-      document.getElementById('hero-sample').textContent = formatNumber.format(data.meta.distinct_shipments);
+      const heroSample = document.getElementById('hero-sample');
+      if (heroSample) heroSample.textContent = formatNumber.format(data.meta.distinct_shipments);
       document.getElementById('lab-raw').textContent = formatNumber.format(data.meta.raw_events);
       document.getElementById('lab-clean').textContent = formatNumber.format(data.meta.distinct_shipments);
       document.getElementById('feature-rate').firstChild.textContent = formatRate.format(current.rate);
@@ -68,6 +69,15 @@
 
   const filters = [...document.querySelectorAll('.filter')];
   const cards = [...document.querySelectorAll('.work-card')];
+  if (!reducedMotion && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    cards.forEach(card => {
+      card.addEventListener('pointermove', event => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--pointer-x', `${((event.clientX - rect.left) / rect.width * 100).toFixed(1)}%`);
+        card.style.setProperty('--pointer-y', `${((event.clientY - rect.top) / rect.height * 100).toFixed(1)}%`);
+      });
+    });
+  }
   filters.forEach(button => button.addEventListener('click', () => {
     const category = button.dataset.filter;
     filters.forEach(item => {
@@ -142,6 +152,8 @@
   caseDialog.addEventListener('click', event => { if (event.target === caseDialog) caseDialog.close(); });
 
   const items = [
+    { label: 'Mapa Vivo de Perdas 3D', group: 'Projeto', href: 'projetos/mapa-vivo.html' },
+    { label: 'Demonstração do mapa 3D', group: 'Demo', href: 'https://kiaestudio.github.io/mapa-vivo-de-perdas-3d/' },
     { label: 'Loss Intelligence', group: 'Projeto', href: 'projetos/perdas.html' },
     { label: 'Planejamento em 52 semanas', group: 'Projeto', href: 'projetos/manutencao.html' },
     { label: 'Action Planner', group: 'Projeto', href: 'projetos/acoes.html' },
